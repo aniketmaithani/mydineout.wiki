@@ -8,6 +8,7 @@ Status Code : 200 OK
 
 
 ```
+```
 [
 {
 id : <id_of_the_restaurant>,
@@ -32,7 +33,6 @@ is_favourite: true/false,
 ]
 ```
 
-``` 
 - This endpoint list restaurant based on user preference of City, Postal Code and Country.
 
 
