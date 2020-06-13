@@ -37,7 +37,7 @@ is_favourite: true/false,
 #### 2./api/v1/restaurant/getrestaurantbydistance/
 ```
 Type of Request : POST
-Status Code : 200 OK
+Status Code : 201 OK
 ```
 
 ### POST REQUEST PARAMS : 
@@ -82,3 +82,26 @@ is_open: true/false
 ```
 
 - This endpoint list restaurant based on user distance to the restaurant and whether the restaurant is currently open or not. 
+
+#### 2./api/v1/restaurant/markfavrestaurant/:id
+```
+Type of Request : GET
+Status Code : 200 OK
+```
+
+
+### Output : [proposed]
+```
+[
+{
+id : <id_of_the_restaurant>,
+name_of_the_restaurant : <name>,
+city: <city>,
+postal_code: <postal_code>,
+country: <country>,
+is_favourite: *true*
+}
+]
+```
+
+- This endpoint allows user to mark his/her favourite restaurant
