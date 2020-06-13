@@ -1,13 +1,11 @@
 ## Proposed Endpoints 
 
-#### 1. /api/v1/restaurant/getrestaurant?city=<city>&postalcode=<postal_code>&country=<country>
+#### 1./api/v1/restaurant/getrestaurant?city=<city>&postalcode=<postal_code>&country=<country>
 ```
 Type of Request : GET
-Output : [proposed]
 Status Code : 200 OK
-
-
 ```
+### Output : [proposed]
 ```
 [
 {
