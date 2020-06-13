@@ -99,7 +99,7 @@ name_of_the_restaurant : <name>,
 city: <city>,
 postal_code: <postal_code>,
 country: <country>,
-is_favourite: *true*
+is_favourite: **true**
 }
 ]
 ```
