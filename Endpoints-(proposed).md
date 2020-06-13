@@ -1,5 +1,6 @@
 ## Proposed Endpoints 
 
+### 1.
 ```
 /api/v1/restaurant/getrestaurant?city=<city>&postalcode=<postal_code>&country=<country>
 ``` 
