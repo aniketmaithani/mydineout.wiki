@@ -1,5 +1,9 @@
 ## Proposed Endpoints 
 
+## Authentication 
+- The webapp supports basic auth. 
+
+
 #### 1./api/v1/restaurant/getrestaurant?city=<city>&postalcode=<postal_code>&country=<country>
 ```
 Type of Request : GET
