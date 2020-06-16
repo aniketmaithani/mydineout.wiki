@@ -38,22 +38,11 @@ is_favourite: true/false,
 - This endpoint list restaurant based on user preference of City, Postal Code and Country.
 
 
-#### 2./api/v1/restaurant/getrestaurantbydistance/
+#### 2./api/v1/restaurant/getrestaurantbydistance?lat=<lat>&long=<long>
 ```
-Type of Request : POST
-Status Code : 201 OK
+Type of Request : GET
+Status Code : 200 OK
 ```
-
-### POST REQUEST PARAMS : 
-
-```
-{
-"lat": <latitude_of_user_location>,
-"long": <longitude_of_user_location>,
-"is_open": true/false
-}
-```
-
 
 ### Output : [proposed]
 ```
