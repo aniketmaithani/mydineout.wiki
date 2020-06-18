@@ -32,7 +32,7 @@
 - These endpoints are protected via token-auth
 
 
-### `api/v1/restaurant/getrestaurant?country=:country&pincode=:pincode&city=:city` 
+- ### `api/v1/restaurant/getrestaurant?country=:country&pincode=:pincode&city=:city` 
 
 ### Request Type : GET
 
@@ -131,7 +131,7 @@
 ```
 
 
-### `/api/v1/restaurant/getinfomydistance?lat=:lat&long=:long` 
+- ### `/api/v1/restaurant/getinfomydistance?lat=:lat&long=:long` 
 
 ### Request Type : GET
 
@@ -161,7 +161,7 @@
 #### Shows output from nearest to farthest.
 
 
-### `/api/v1/restaurant/blacklistrestaurant?rid=:restaurant_id
+- ### `/api/v1/restaurant/blacklistrestaurant?rid=:restaurant_id
 
 ### Request Type : GET
 
@@ -179,7 +179,7 @@
 ```
 
 
-### `/api/v1/restaurant/favouriterestaurant?rid=:restaurant_id
+- ### `/api/v1/restaurant/favouriterestaurant?rid=:restaurant_id
 
 ### Request Type : GET
 
