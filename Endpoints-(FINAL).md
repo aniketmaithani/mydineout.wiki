@@ -32,7 +32,7 @@
 - These endpoints are protected via token-auth
 
 
-## `api/v1/restaurant/getrestaurant?country=:country&pincode=:pincode&city=:city` 
+### `api/v1/restaurant/getrestaurant?country=:country&pincode=:pincode&city=:city` 
 
 ### Request Type : GET
 
@@ -128,4 +128,70 @@
         "is_open": true
     }
 ]
+```
+
+
+### `/api/v1/restaurant/getinfomydistance?lat=:lat&long=:long` 
+
+### Request Type : GET
+
+### Headers : 
+
+```
+{
+  'Authorization': 'Token token_value'
+}
+```
+### Response [Code : 200 OK]
+
+```
+[
+    {
+        "name_of_the_restaurant": "Hatfield and Sons",
+        "opening_time": "10:00:00",
+        "closing_time": "23:00:00",
+        "city": "Gurugram",
+        "pincode": "122018",
+        "location": "SRID=4326;POINT (93.0752 44.4024)",
+        "is_favourite": false,
+        "is_open": true
+    },
+]
+
+#### Shows output from nearest to farthest.
+
+
+### `/api/v1/restaurant/blacklistrestaurant?rid=:restaurant_id
+
+### Request Type : GET
+
+### Headers : 
+
+```
+{
+  'Authorization': 'Token token_value'
+}
+```
+### Response [Code : 200 OK]
+
+```
+{"Success":"Restaurant has been blacklisted"}
+```
+
+
+### `/api/v1/restaurant/favouriterestaurant?rid=:restaurant_id
+
+### Request Type : GET
+
+### Headers : 
+
+```
+{
+  'Authorization': 'Token token_value'
+}
+```
+### Response [Code : 200 OK]
+
+```
+{"Success":"Restaurant has been blacklisted"}
 ```
