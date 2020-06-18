@@ -1,0 +1,1 @@
+Refer to the ER diagram [here](https://www.dropbox.com/s/upra7p8taqqcc3v/er_diagram.png?dl=0)
