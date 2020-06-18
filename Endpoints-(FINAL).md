@@ -142,6 +142,7 @@
   'Authorization': 'Token token_value'
 }
 ```
+
 ### Response [Code : 200 OK]
 
 ```
@@ -157,11 +158,12 @@
         "is_open": true
     },
 ]
+```
 
 #### Shows output from nearest to farthest.
 
 
-### `/api/v1/restaurant/blacklistrestaurant?rid=:restaurant_id
+### `/api/v1/restaurant/blacklistrestaurant?rid=:restaurant_id`
 
 ### Request Type : GET
 
@@ -179,7 +181,7 @@
 ```
 
 
-### `/api/v1/restaurant/favouriterestaurant?rid=:restaurant_id
+### `/api/v1/restaurant/favouriterestaurant?rid=:restaurant_id`
 
 ### Request Type : GET
 
@@ -194,4 +196,5 @@
 
 ```
 {"Success":"Restaurant has been blacklisted"}
+
 ```
